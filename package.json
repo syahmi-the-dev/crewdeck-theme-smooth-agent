@@ -1,0 +1,9 @@
+{
+  "name": "crewdeck-theme-smooth-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smooth Agent: a Crew theme for Crewdeck",
+  "type": "module",
+  "scripts": { "build": "node source/build.mjs" },
+  "devDependencies": { "three": "^0.188.0" }
+}

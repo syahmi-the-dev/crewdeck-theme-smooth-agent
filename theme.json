@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "name": "Smooth Agent",
+  "author": "syahmi-the-dev",
+  "licence": "MIT",
+  "description": "A secret agent who never loses his cool, with gadget technicians as subagents.",
+  "captain": "captain.glb",
+  "helper": "helper.glb",
+  "style": "cartoon",
+  "view": {
+    "zoom": 0.99,
+    "x": 0,
+    "y": -0.03
+  },
+  "helperView": {
+    "zoom": 0.88,
+    "x": 0,
+    "y": -0.1
+  },
+  "once": [],
+  "animations": {
+    "idle": [
+      "Smoke",
+      "Lean",
+      "Cuffs"
+    ],
+    "thinking": [
+      "Hologram",
+      "Ponder"
+    ],
+    "running_tool": [
+      "Laptop",
+      "Laser",
+      "AirKeys"
+    ],
+    "waiting_subagent": [
+      "Espresso",
+      "Earpiece"
+    ],
+    "needs_approval": [
+      "Folder",
+      "Siren"
+    ],
+    "your_turn": [
+      "Wink",
+      "ForYou"
+    ],
+    "failed": [
+      "Blast",
+      "Dangle"
+    ],
+    "unresponsive": [
+      "Frozen"
+    ],
+    "ended": [
+      "Nap"
+    ],
+    "planning": [
+      "Blueprint",
+      "Map"
+    ],
+    "typing": [
+      "Laptop",
+      "AirKeys"
+    ],
+    "hammering": [
+      "Laser"
+    ],
+    "searching": [
+      "Scanner",
+      "Loupe"
+    ],
+    "completed": [
+      "Fireworks",
+      "Jetpack"
+    ],
+    "stopped": [
+      "Nap"
+    ]
+  },
+  "helperAnimations": {
+    "idle": [
+      "Tea",
+      "Twirl",
+      "Moustache"
+    ],
+    "thinking": [
+      "Hologram",
+      "Ponder"
+    ],
+    "running_tool": [
+      "Laptop",
+      "Laser",
+      "AirKeys"
+    ],
+    "waiting_subagent": [
+      "Espresso",
+      "Earpiece"
+    ],
+    "needs_approval": [
+      "Folder",
+      "Siren"
+    ],
+    "your_turn": [
+      "Wink",
+      "ForYou"
+    ],
+    "failed": [
+      "Blast",
+      "Dangle"
+    ],
+    "unresponsive": [
+      "Frozen"
+    ],
+    "ended": [
+      "Nap"
+    ],
+    "planning": [
+      "Blueprint",
+      "Map"
+    ],
+    "typing": [
+      "Laptop",
+      "AirKeys"
+    ],
+    "hammering": [
+      "Laser",
+      "Hammer"
+    ],
+    "searching": [
+      "Scanner",
+      "Loupe"
+    ],
+    "completed": [
+      "Fireworks",
+      "Jetpack"
+    ],
+    "stopped": [
+      "Nap"
+    ]
+  }
+}
