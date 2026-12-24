@@ -8,14 +8,14 @@
   "helper": "helper.glb",
   "style": "cartoon",
   "view": {
-    "zoom": 0.99,
-    "x": 0,
-    "y": -0.03
-  },
-  "helperView": {
-    "zoom": 0.88,
+    "zoom": 1.15,
     "x": 0,
     "y": -0.1
+  },
+  "helperView": {
+    "zoom": 1,
+    "x": 0,
+    "y": -0.14
   },
   "once": [],
   "animations": {

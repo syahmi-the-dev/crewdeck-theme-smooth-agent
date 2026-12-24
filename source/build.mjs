@@ -54,6 +54,6 @@ await build('captain.glb', 'agent', animations)
 await build('helper.glb', 'helper', helperAnimations)
 writeFileSync(out('theme.json'), JSON.stringify({
   format: 1, name: 'Smooth Agent', author: 'syahmi-the-dev', licence: 'MIT', description: 'A secret agent who never loses his cool, with gadget technicians as subagents.',
-  captain: 'captain.glb', helper: 'helper.glb', style: 'cartoon', view: { zoom: 0.99, x: 0, y: -0.03 }, helperView: { zoom: 0.88, x: 0, y: -0.1 },
+  captain: 'captain.glb', helper: 'helper.glb', style: 'cartoon', view: { zoom: 1.15, x: 0, y: -0.1 }, helperView: { zoom: 1, x: 0, y: -0.14 },
   once: [], animations, helperAnimations
 }, null, 2) + '\n')
