@@ -3,16 +3,18 @@
 A Crew theme for [Crewdeck](https://github.com/syahmi-the-dev/Crewdeck): a secret agent who never loses his cool, in place of the
 robots.
 
-- **Main agents** are the agent: slick hair, black sunglasses, a tailored suit and a cigar. His tie, pocket square and watch have
-  the colour of the status.
-- **Subagents** are his field technicians: short, round, with a grey moustache, a bowler hat and round dark glasses. The hat band and
-  the bow tie have the colour of the status, the waistcoat the colour of the kind of subagent.
-- 28 animations: smoke rings, a hologram out of the watch, a computer in a briefcase, a laser pen, glasses that scan, a plan hidden in
-  the umbrella, a gadget that blows up in his hands, a grapple rope that worked more or less, a jetpack. No weapons.
+- **Main agents** are the agent: styled dark hair, a little stubble, black sunglasses, a tailored suit and now and then a cigar. His
+  tie and pocket square have the colour of the status.
+- **Subagents** are the old gadget maker of the service: bald, a big white moustache, brass goggles and pens in his waistcoat. The bow
+  tie has the colour of the status, the waistcoat the colour of the kind of subagent.
+- Both are seen from the chest up, so the face and the hands stay large in Crewdeck's small round pictures.
+- 37 moves for the agent and 34 for the maker, each a small story: smoke rings, a globe of light out of the watch, a laser that cuts
+  steel, the red telephone, a smoke bomb that goes off too early, a spider he must not wake; an idea that flickers, a drill that shakes
+  all of him, a box with a boxing glove in it. No guns.
 
-![The agent and the technician](preview.png)
+![The agent and the gadget maker](preview.png)
 
-An original character. The agent smokes; the technicians don't.
+Original characters, made in code. The agent smokes; the maker drinks tea.
 
 ## Install
 
@@ -24,7 +26,7 @@ Agent for main agents, subagents, or both.
 | File | What it is |
 |---|---|
 | `theme.json` | Name, licence, and which animation plays for which status |
-| `captain.glb`, `helper.glb` | The agent and the technician: 3D model, skeleton and animations |
+| `captain.glb`, `helper.glb` | The agent and the gadget maker: 3D model, skeleton and animations |
 | `source/` | The code that makes them. Crewdeck never reads or runs it. |
 
 ## Change it
@@ -34,9 +36,17 @@ npm install
 npm run build
 ```
 
-`source/build.mjs` has which move goes with which status, `source/moves.mjs` the moves, `source/people.mjs` the colours, shapes and
-faces of both and their gadgets, `source/body.mjs` the soft shapes and the skeleton. The build writes the two `.glb` files and
-`theme.json`; commit them, because Crewdeck installs only those.
+| In `source/` | What it has |
+|---|---|
+| `moves.mjs` | Every move, and at the end which moves go with which status |
+| `act.mjs` | Timing: ease, snap, spring, blinks, breath, and the loop |
+| `people.mjs` | Body, clothes, arms, hands and the skeleton |
+| `heads.mjs` | Faces, hair, mouths, sunglasses and goggles |
+| `props.mjs` | The gadgets |
+| `shapes.mjs` | Soft shapes, painted shade and the dark line around everything |
+| `build.mjs` | Writes the two `.glb` files and `theme.json` |
+
+Commit what the build writes, because Crewdeck installs only those files.
 
 Check a theme with Crewdeck's own rules, from a copy of Crewdeck: `node scripts/crew-theme.mjs <this folder>`.
 

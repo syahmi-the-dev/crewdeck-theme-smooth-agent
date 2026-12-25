@@ -3,140 +3,189 @@
   "name": "Smooth Agent",
   "author": "syahmi-the-dev",
   "licence": "MIT",
-  "description": "A secret agent who never loses his cool, with gadget technicians as subagents.",
+  "description": "A secret agent who never loses his cool, with an old gadget maker as subagent.",
   "captain": "captain.glb",
   "helper": "helper.glb",
-  "style": "cartoon",
+  "style": "as made",
   "view": {
-    "zoom": 1.15,
+    "zoom": 1.6363,
     "x": 0,
-    "y": -0.1
+    "y": -0.6398
   },
   "helperView": {
-    "zoom": 1,
+    "zoom": 1.6605,
     "x": 0,
-    "y": -0.14
+    "y": -0.6612
   },
   "once": [],
   "animations": {
     "idle": [
       "Smoke",
-      "Lean",
-      "Cuffs"
+      "Cuffs",
+      "CoinRoll",
+      "NodOff",
+      "Comb"
     ],
     "thinking": [
       "Hologram",
-      "Ponder"
+      "Ponder",
+      "Polish",
+      "Chess"
     ],
     "running_tool": [
-      "Laptop",
-      "Laser",
-      "AirKeys"
+      "LaserWatch",
+      "Swipe",
+      "Briefcase",
+      "WireCut",
+      "Typing",
+      "PrintScan"
     ],
     "waiting_subagent": [
       "Espresso",
+      "Newspaper",
+      "Cards",
       "Earpiece"
     ],
     "needs_approval": [
-      "Folder",
-      "Siren"
+      "Dossier",
+      "Knock",
+      "RedPhone",
+      "Beacon"
     ],
     "your_turn": [
       "Wink",
-      "ForYou"
+      "Toast",
+      "YourMove",
+      "Ace"
     ],
     "failed": [
       "Blast",
-      "Dangle"
+      "Facepalm",
+      "SmokeBomb",
+      "Disguise"
     ],
     "unresponsive": [
-      "Frozen"
+      "Frozen",
+      "Spider",
+      "Statue"
     ],
     "ended": [
-      "Nap"
+      "Nap",
+      "HatTip",
+      "Sink"
     ],
     "planning": [
-      "Blueprint",
-      "Map"
+      "Hologram",
+      "Chess",
+      "Swipe"
     ],
     "typing": [
-      "Laptop",
-      "AirKeys"
+      "Typing",
+      "Swipe",
+      "PrintScan"
     ],
     "hammering": [
-      "Laser"
+      "LaserWatch",
+      "WireCut",
+      "Briefcase"
     ],
     "searching": [
-      "Scanner",
-      "Loupe"
+      "Newspaper",
+      "PrintScan",
+      "Hologram"
     ],
     "completed": [
-      "Fireworks",
-      "Jetpack"
+      "Toast",
+      "Ace",
+      "Wink"
     ],
     "stopped": [
-      "Nap"
+      "Nap",
+      "HatTip",
+      "Sink"
     ]
   },
   "helperAnimations": {
     "idle": [
       "Tea",
-      "Twirl",
-      "Moustache"
+      "Moustache",
+      "Nap"
     ],
     "thinking": [
-      "Hologram",
-      "Ponder"
-    ],
-    "running_tool": [
-      "Laptop",
-      "Laser",
-      "AirKeys"
-    ],
-    "waiting_subagent": [
-      "Espresso",
-      "Earpiece"
-    ],
-    "needs_approval": [
-      "Folder",
-      "Siren"
-    ],
-    "your_turn": [
-      "Wink",
-      "ForYou"
-    ],
-    "failed": [
-      "Blast",
-      "Dangle"
-    ],
-    "unresponsive": [
-      "Frozen"
-    ],
-    "ended": [
-      "Nap"
+      "Moustache",
+      "Cogs",
+      "Bulb",
+      "Scratch"
     ],
     "planning": [
       "Blueprint",
-      "Map"
+      "Map",
+      "Checklist",
+      "Tape"
     ],
     "typing": [
-      "Laptop",
-      "AirKeys"
+      "Keyboard",
+      "Remote",
+      "LightKeys"
     ],
     "hammering": [
-      "Laser",
-      "Hammer"
+      "Hammer",
+      "Solder",
+      "Drill",
+      "Wrench"
     ],
     "searching": [
-      "Scanner",
-      "Loupe"
+      "Loupe",
+      "Nightsight",
+      "Radar",
+      "Rummage"
+    ],
+    "needs_approval": [
+      "Button",
+      "Wave",
+      "Beacon",
+      "Knock"
     ],
     "completed": [
-      "Fireworks",
-      "Jetpack"
+      "Popper",
+      "ThumbUp",
+      "BowTie",
+      "Tea"
+    ],
+    "failed": [
+      "Blast",
+      "Jack",
+      "Zap"
     ],
     "stopped": [
+      "Nap",
+      "PackUp",
+      "Sink"
+    ],
+    "running_tool": [
+      "Hammer",
+      "Keyboard",
+      "Wrench",
+      "Drill"
+    ],
+    "waiting_subagent": [
+      "Tea",
+      "Moustache",
+      "Scratch"
+    ],
+    "your_turn": [
+      "ThumbUp",
+      "Popper",
+      "BowTie"
+    ],
+    "unresponsive": [
+      "Statue",
       "Nap"
+    ],
+    "ended": [
+      "Nap",
+      "PackUp",
+      "Sink"
     ]
   }
 }
